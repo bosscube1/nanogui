@@ -1,0 +1,15 @@
+# Virtualenv
+.venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local settings / logs (these live in %LOCALAPPDATA%\NanoGPTWin, never here)
+*.log
+settings.json
